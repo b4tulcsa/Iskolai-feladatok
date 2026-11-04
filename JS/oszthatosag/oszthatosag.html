@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>oszthatosag</title>
+</head>
+<body>
+    <h1>oszthatosag</h1>
+
+    <label for="szam1">Egyik szám: </label>
+    <input type="text" id="szam1">
+    <br>
+    <label for="szam2">Masik szám: </label>
+    <input type="text" id="szam2">
+    <br>
+    <button onclick="muvelet();">Szamold</button>
+    <br>
+    <div id="ki"></div>
+
+    <script>
+        function muvelet(){
+            let sz1 = parseInt(document.getElementById("szam1").value);
+            let sz2 = parseInt(document.getElementById("szam2").value);
+            
+            let ki = document.getElementById("ki");
+            if (isFinite(sz1) && isFinite(sz2)){
+                if (sz1<sz2){
+                    if (sz2 % sz1 == 0){
+                        ki.innerHTML = "A ket szam oszthato egymassal"
+                    }
+                    else{
+                        ki.innerHTML = "A ket szam nem oszthato egymassal"
+                    }
+                }
+                else{
+                    if (sz1 % sz2 == 0){
+                        ki.innerHTML = "A ket szam oszthato egymassal"
+                    }
+                }
+            }
+            else{
+                ki.innerHTML = "Helytelen adat"
+            }
+
+        }
+    </script>
+</body>
+</html>
