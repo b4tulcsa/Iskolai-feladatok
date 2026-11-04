@@ -1,0 +1,53 @@
+body{
+    background-color: whitesmoke;
+    margin-left: 7%;
+    margin-right: 7%;
+    background-color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.2em;
+    text-align: justify;
+}
+img{
+    width: 33%;
+    border-radius: 10px;
+}
+.elsokep{
+    transform: rotate(5deg);
+}
+.masodikkep{
+    transform: scale(1.1);
+}
+.haramadikkep{
+    transform: translate(20px 10px);
+}
+hr{
+    height: 3px;
+    background-color: black;
+    border-radius: 10px;
+}
+th{
+    background-color: rgb(98, 107, 12);
+    color: white;
+}
+table tr:nth-child(even){
+    background-color: white;
+}
+table tr:nth-child(odd){
+    background-color: rgb(219, 216, 171);
+}
+table{
+    border-collapse: collapse;
+    text-align: center;
+}
+td{
+    border: 1px solid gray;
+}
+td,th{
+    padding-right: 25px;
+}
+th:nth-child(1),td:nth-child(1){
+    text-align: left;
+}
+table tr:hover{
+    background-color: beige;
+}

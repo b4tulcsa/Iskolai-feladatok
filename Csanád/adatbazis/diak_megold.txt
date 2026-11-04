@@ -1,4 +1,4 @@
-CREATE DATABASE ruhazat CHARACTER SET utf8 COLLATE utf8_hungarian_ci;
+CREATE DATABASE diakok CHARACTER SET utf8 COLLATE utf8_hungarian_ci;
 
 CREATE TABLE tanulok (
 tanulo SMALLINT AUTO_INCREMENT PRIMARY KEY,
@@ -32,3 +32,29 @@ UPDATE `tanulok` SET `nev`='Mária Erzsébet', szuldatum = "1998.01.17" WHERE ne
 DELETE FROM `tanulok` WHERE tanulo = 1;
 
 ALTER TABLE tanulok DROP nyelviismeret;
+
+CREATE TABLE hianyzasok (
+	tanuloaz SMALLINT,
+    hianyzasdatum date,
+    igazoltora tinyint,
+    igazolatlanora tinyint
+);
+
+INSERT INTO `hianyzasok`
+(`tanuloaz`, `hianyzasdatum`, `igazoltora`, `igazolatlanora`) VALUES 
+(3,	"2013.09.04",	6,	0),
+(3,	"2013.09.05",	5,	1),
+(2,	"2013.11.05",	8,	0),
+(1,	"2013.10.02",	7,	0),
+(5,	"2013.09.24",	0,	6),
+(2,	"2013.09.06",	5,	0);
+
+ALTER TABLE `hianyzasok` ADD PRIMARY KEY(`tanuloaz`, `hianyzasdatum`);
+
+ALTER TABLE hianyzasok ADD hianyzasoka text;
+
+UPDATE hianyzasok SET hianyzasoka = 'iskolaérdekben történő hiányzás' WHERE tanuloaz = 1;
+
+UPDATE hianyzasok SET hianyzasoka = 'orvosi igazolás' WHERE tanuloaz = 3;
+
+DELETE FROM hianyzasok WHERE tanuloaz = 2 AND hianyzasdatum = '2013-11-05';

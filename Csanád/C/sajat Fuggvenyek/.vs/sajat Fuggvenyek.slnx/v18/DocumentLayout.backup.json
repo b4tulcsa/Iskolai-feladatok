@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "J:\\2026_2027\\C\\sajat Fuggvenyek\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93E023BB-E5B6-47D3-A8A1-EB342A3AF6AC}|sajat Fuggvenyek\\sajat Fuggvenyek.csproj|j:\\2026_2027\\c\\sajat fuggvenyek\\sajat fuggvenyek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E023BB-E5B6-47D3-A8A1-EB342A3AF6AC}|sajat Fuggvenyek\\sajat Fuggvenyek.csproj|solutionrelative:sajat fuggvenyek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "J:\\2026_2027\\C\\sajat Fuggvenyek\\sajat Fuggvenyek\\Program.cs",
+              "RelativeDocumentMoniker": "sajat Fuggvenyek\\Program.cs",
+              "ToolTip": "J:\\2026_2027\\C\\sajat Fuggvenyek\\sajat Fuggvenyek\\Program.cs",
+              "RelativeToolTip": "sajat Fuggvenyek\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T09:59:40.829Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

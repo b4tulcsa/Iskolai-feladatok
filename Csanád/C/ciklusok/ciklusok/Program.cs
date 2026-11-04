@@ -1,2 +1,8 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿int x = 1;
+do
+{
+    Console.Write("Adj meg egy számot (0 a kilépéshez):");
+    x = int.Parse(Console.ReadLine());
+} while (x != 0);
+
+Console.WriteLine("neuron activation");

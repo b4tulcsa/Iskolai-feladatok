@@ -20,6 +20,30 @@
         transform: matrix(1.5,0.1,-0.1,1.2,40,30);
     }
 
+
+    @keyframes rotatescale{
+        0% {
+            transform: rotate(0deg) scale(1);
+        }
+        50% {
+            transform: rotate(180deg) scale(2);
+        }
+        100% {
+            transform: rotate(360deg) scale(1);
+        }
+    }
+
+    .animated-img {
+         width: 300px;
+         margin-top: 30px;
+         animation: rotatescale 5s linear infinite;
+    }
+
+    .animated-img:hover{
+        animation: none;
+
+        border-radius: 150px;
+    }
 </style>
 <div class="image-container">
     <h2>Alap 2d transform + hover matrix</h2>
@@ -28,7 +52,7 @@
     <br><br><br><br>
     <h2>Anumált kép (rotate + scale)</h2>
     <br><br><br><br>
-    <img src="https://picsum.photos/id/238/300/200" alt="animated-img">
+    <img src="https://picsum.photos/id/238/300/200" alt="animated-img" class="animated-img">
 </div>
 
 </head>

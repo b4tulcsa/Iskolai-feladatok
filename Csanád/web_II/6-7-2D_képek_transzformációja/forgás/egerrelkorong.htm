@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korong</title>
+
+<style>
+    .korong{
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        margin: 100px auto;
+    
+        background-image: url(lemez.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+
+
+        animation: forog-jobbra 4s linear infinite;
+    }
+
+    .korong:hover{
+        animation: forog-balra 4s linear infinite;
+    }
+
+
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #f0f0f0;
+    }
+
+
+    @keyframes forog-jobbra{
+        from{
+            transform: rotate(0deg); 
+        }
+        to{
+            transform: rotate(360deg);
+        }
+    }
+    
+    @keyframes forog-balra{
+        from{
+            transform: rotate(360deg); 
+        }
+        to{
+            transform: rotate(0deg);
+        }
+
+    }
+    
+</style>
+</head>
+<body>
+    <div class="korong"></div>
+</body>
+</html>

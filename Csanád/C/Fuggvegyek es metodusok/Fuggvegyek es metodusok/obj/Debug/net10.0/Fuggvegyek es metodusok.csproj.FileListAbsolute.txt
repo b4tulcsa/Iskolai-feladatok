@@ -1,0 +1,15 @@
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\bin\Debug\net10.0\Fuggvegyek es metodusok.exe
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\bin\Debug\net10.0\Fuggvegyek es metodusok.deps.json
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\bin\Debug\net10.0\Fuggvegyek es metodusok.runtimeconfig.json
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\bin\Debug\net10.0\Fuggvegyek es metodusok.dll
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\bin\Debug\net10.0\Fuggvegyek es metodusok.pdb
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\Fuggvegyek es metodusok.GeneratedMSBuildEditorConfig.editorconfig
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\Fuggvegyek es metodusok.AssemblyInfoInputs.cache
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\Fuggvegyek es metodusok.AssemblyInfo.cs
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\Fuggvegyek es metodusok.csproj.CoreCompileInputs.cache
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\Fuggvegyek es metodusok.dll
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\refint\Fuggvegyek es metodusok.dll
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\Fuggvegyek es metodusok.pdb
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\Fuggvegyek es metodusok.genruntimeconfig.cache
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\ref\Fuggvegyek es metodusok.dll
+J:\2026_2027\C\Fuggvegyek es metodusok\Fuggvegyek es metodusok\obj\Debug\net10.0\Fuggvegy.FDE5B65E.Up2Date

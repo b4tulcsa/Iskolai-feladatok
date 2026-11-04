@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korong</title>
+
+<style>
+    .korong{
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        margin: 100px auto;
+        animation: forgas 2s infinite ;
+    
+        background-image: url(lemez.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    }
+
+
+    @keyframes forgas{
+        0%{
+            transform: rotate(0deg) scale(1); 
+        }
+        100%{
+            transform: rotate(360deg) scale(5);
+        }
+
+    }
+    
+</style>
+</head>
+<body>
+    <div class="korong"></div>
+</body>
+</html>

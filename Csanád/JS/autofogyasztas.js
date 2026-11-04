@@ -6,7 +6,7 @@ function muvelet(){
 
             let megtett = oraallas2 - oraallas1
             let fogyasztas = mennyi / megtett
-            let fizettem = megtett * fogyasztas * ar
+            let fizettem = megtett * fogyasztas *ar / 10
 
             document.getElementById("valasz").innerHTML=`a két utolsó tankolás között megtett út nagysága ${megtett} km`
             document.getElementById("valasz2").innerHTML=`100 km-re jutó fogyasztás nagysága ${fogyasztas*100} liter/100 km`

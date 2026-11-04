@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termofold</title>
+    <link rel="stylesheet" href="termofold.css">
+    <script src="termofold.js" defer></script>
+</head>
+<style>
+    body{
+        background-color: rgb(255, 234, 196);
+        color: rgb(65, 65, 65);
+    }
+    div{
+        margin-left: 40%;
+    }
+
+</style>
+<body>
+<div>
+<h1>Termőföld számláló</h1>
+<br><br>
+    <label for="adat1">A háromszög "a" oldala (m): </label>
+    <input id="adat1" size="10" type="number" placeholder="Pl.: 30">
+<br>
+    <label for="adat2">A háromszög "b" oldala (m): </label>
+    <input id="adat2" size="10" type="number" placeholder="Pl.: 40">
+<br>
+    <label for="adat3">A háromszög "c" oldala (m): </label>
+    <input id="adat3" size="10" type="number" placeholder="Pl.: 50">
+<br>
+    <label for="adat4">Földréteg vastagsága (cm): </label>
+    <input id="adat4" size="10" type="number" placeholder="Pl.: 20">
+<br>
+    <label for="adat5">A föld ára (Ft/m³): </label>
+    <input id="adat5" size="10" type="number" placeholder="Pl.: 6000">
+<br><br>
+<button onclick="muvelet()">Számolás</button>
+<br>
+<p id="valasz"></p>
+<p id="valasz2"></p>
+<p id="valasz3"></p>
+<p id="valasz4"></p>
+<p id="valasz5"></p>
+<br>
+</div>
+</body>
+</html>
