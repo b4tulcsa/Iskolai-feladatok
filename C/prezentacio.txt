@@ -1,0 +1,29 @@
+kb 5-10 perc
+-1 dia 1 perc 
+-nincs kép
+-ne legyen bonyolult
+-letisztult
+-rolad szól(te beszélj és a háttérben minimal)
+-csak felsorolás
+-alap bevezetés
+-basic szoveg
+-ki ker venni hogy mi legyen a sulypont
+-nagy betűméret
+-összehasonlítás (mivel jobb ez mint másik a piacon)
+-egyszerű
+-hasonló színhasználat
+-lassan hozzuk be az információkat és az után miután el mondtad a cuccokat (elmondod a lényeget -> ez készül belőle stb)
+-legyenek ábrák ha van
+-legyen hogy mit lehet tovább fejleszteni (ez lehet straight cap)
+
+
+bevezetés
+.menu -> mirol fogsz beszélni
+.motiváció
+
+
+fontos, hogy milyen kivetítön van ->változik a képarány és akkor elég cooked
+szineknél a szin is fontos ne legyen nehéz a szemeken (vörös)
+ne legyen rozsaszin
+
+-ne felolvasd, kötsd össze a slideokat és összefüggő értelmes mondatokban beszély (ofc) 

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakásfelújítás</title>
+    <script src="lakasfelujitas.js" defer></script>
+</head>
+<style>
+    body{
+        background-color: rgb(255, 234, 196);
+        color: rgb(65, 65, 65);
+    }
+    div{
+        margin-left: 40%;
+    }
+</style>
+<body>
+<div>
+<h1>Szobafelújítás költségei</h1>
+<br>
+    <label for="adat1">Szélesség (m): </label>
+    <input id="adat1" size="10" type="number" placeholder="Pl.: 4">
+<br>
+    <label for="adat2">Hosszúság (m): </label>
+    <input id="adat2" size="10" type="number" placeholder="Pl.: 5">
+<br>
+    <label for="adat3">Magasság (m): </label>
+    <input id="adat3" size="10" type="number" placeholder="Pl.: 2.7">
+<br>
+    <label for="adat4">Ablakok száma: </label>
+    <input id="adat4" size="10" type="number" placeholder="Pl.: 1">
+<br>
+    <label for="adat5">Ajtók száma: </label>
+    <input id="adat5" size="10" type="number" placeholder="Pl.: 1">
+<br><br>
+<button onclick="muvelet()">Számolás</button>
+<br>
+<p id="valasz"></p>
+<p id="valasz2"></p>
+<p id="valasz3"></p>
+<p id="valasz4"></p>
+<p id="valasz5"></p>
+</div>
+
+</body>
+</html>

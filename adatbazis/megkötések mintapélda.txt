@@ -1,0 +1,55 @@
+CREATE DATABASE iskola CHARACTER SET utf8 COLLATE utf8_hungarian_ci;
+use database iskola
+CREATE TABLE diak (
+   diakAZ int PRIMARY KEY,
+   nev varchar(100) NOT null,
+   email varchar(100) NOT null UNIQUE,
+   szuldatum date NOT null,
+   testverszam tinyint,
+   INDEX nevIDX(nev),
+   INDEX(szuldatum)
+);
+
+-- megj. nevIDX lesz a nev szerinti indexelésnek a neve
+-- megj. a szuldatum indexének a mezőnévvel megegyező a neve
+
+INSERT INTO `diak`(`diakAZ`, `nev`, `email`, `szuldatum`, `testverszam`) 
+VALUES 
+(1,'Kacsa Kázmér','kiskacsa@gmail.com','2010-05-07',1),
+(2,null,'rozoga.tihamer@vasvari.org','2005-11-11',0);
+
+-- megj. A null érték ellenére lefut a parancs, de Warning üzenetet kapunk.
+
+INSERT INTO `diak`(`diakAZ`, `nev`, `email`, `szuldatum`, `testverszam`)
+VALUES 
+(3,'Folyam Éva','rozoga.tihamer@vasvari.org','2000-09-18',3);
+
+-- megj. ez a parancs nem fut le, mert már volt ilyen email cím - Unique erősebb megkötés, mint a not null
+
+INSERT INTO `diak`(`diakAZ`, `nev`, `email`, `szuldatum`, `testverszam`)
+VALUES 
+(3,'Folyam Éva','folyam.eva18@vasvari.org','2000-09-18',3);
+
+-- megj. így már lefut a parancs
+
+-- Töröljük a szuldatum mezőről az indexet!
+DROP INDEX szuldatum ON diak;
+ -- vagy
+ALTER TABLE diak DROP INDEX szuldatum;
+
+-- Rendeljünk egyedi indexet az email mezőhöz! (Már van egy unique bejegyzés ezen a mezőn)
+CREATE UNIQUE INDEX emailIDX ON diak(email);
+ -- vagy
+ALTER TABLE diak ADD UNIQUE INDEX emailIDX(email);
+-- megj. létrehozza az egyedi indexet, de figyelmeztet, hogy diplikált bejegyzés lesz
+
+-- Töröljük az email mezőről a korábbi unique megkötést, hogy ne legyen duplikáció!
+ALTER TABLE diak DROP INDEX email;
+
+-- Töröljük a diakAZ mezőt! Hozzunk létre egy diakID int típusú automatikus sorszám mezőt, amely elsődleges kulcs!
+ALTER TABLE diak DROP diakAZ;
+ALTER TABLE diak ADD diakID int AUTO_INCREMENT PRIMARY KEY FIRST;
+
+
+
+

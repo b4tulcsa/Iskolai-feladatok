@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Képtranszformációs CSS példák</title>
+
+        <style>
+            img {
+                width: 180;
+                height: 120;
+                object-fit: cover;
+                border: 2px solid #ccc;
+                transition: transform 0.3s ease;
+            }
+
+            .rotate {
+                animation: rotateScale 5s linear infinite;
+            }
+
+            .rotate img:hover {
+                animation: none;
+            }
+
+            .scale img:hover {
+                transform: scale(1.5);
+            }
+
+            .translate img:hover {
+                transform: translate(50px, 20px);
+            }
+
+            .skew img:hover {
+                transform: skew(20deg, 10deg);
+            }
+
+            .multiple img:hover {
+                transform: rotate(30deg) scale(1.2) translate(20px, 10px);
+            }
+
+            .hover img:hover {
+                transform: scale(1.2) rotate(15deg);
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container rotate">
+            <h3>Rotation / Forgatás</h3>
+            <img src="https://picsum.photos/100?text=Rotate" alt="Rotate">
+        </div>
+
+        <div class="container scale">
+            <h3>Scale / Nagyítás</h3>
+            <img src="https://picsum.photos/100?text=Scale" alt="Scale">
+        </div>
+
+        <div class="container translate">
+            <h3>Translate / Áthelyezés</h3>
+            <img src="https://picsum.photos/100?text=Translate" alt="Translate">
+        </div>
+
+        <div class="container skew">
+            <h3>Skew / Dőlés</h3>
+            <img src="https://picsum.photos/100?text=Skew" alt="Skew">
+        </div>
+
+        <div class="container multiple">
+            <h3>Multiple / Több transzformáció</h3>
+            <img src="https://picsum.photos/100?text=Multiple" alt="Multiple">
+        </div>
+
+        <div class="container hover">
+            <h3>Hover / Lebegés</h3>
+            <img src="https://picsum.photos/100?text=Hover" alt="Hover">
+        </div>
+    </body>
+</html>

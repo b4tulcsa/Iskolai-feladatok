@@ -1,0 +1,15 @@
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\OOP_class.GeneratedMSBuildEditorConfig.editorconfig
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\OOP_class.AssemblyInfoInputs.cache
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\OOP_class.AssemblyInfo.cs
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\OOP_class.csproj.CoreCompileInputs.cache
+J:\2026_2027\C\OOP_class\OOP_class\bin\Debug\net10.0\OOP_class.exe
+J:\2026_2027\C\OOP_class\OOP_class\bin\Debug\net10.0\OOP_class.deps.json
+J:\2026_2027\C\OOP_class\OOP_class\bin\Debug\net10.0\OOP_class.runtimeconfig.json
+J:\2026_2027\C\OOP_class\OOP_class\bin\Debug\net10.0\OOP_class.dll
+J:\2026_2027\C\OOP_class\OOP_class\bin\Debug\net10.0\OOP_class.pdb
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\OOP_class.dll
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\refint\OOP_class.dll
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\OOP_class.pdb
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\OOP_class.genruntimeconfig.cache
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\ref\OOP_class.dll
+J:\2026_2027\C\OOP_class\OOP_class\obj\Debug\net10.0\OOP_class.csproj.Up2Date

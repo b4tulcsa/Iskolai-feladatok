@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Képtranszformációs CSS példák</title>
+
+        <style>
+            img {
+                width: 300px;
+                object-fit: cover;
+                border: 2px solid #ccc;
+                transform: translate(20px 10px) rotate(10deg) scale(1.1) skew(10deg, 5deg);
+                transition: transform 0.5s ease;
+            }
+
+            img:hover {
+                transform: matrix(1.2, 0.3, -0.3, 1.2, 40, 30);
+            }
+
+            .image-container {
+                width: 300px;
+                margin: 50px auto;
+                text-align: center;
+            }
+        </style>
+    </head>
+
+    <body>
+        <img src="https://picsum.photos/id/237/300/300" alt="Dawg">
+        <img src="https://picsum.photos/id/238/300/300" alt="Ciy">
+    </body>
+</html>

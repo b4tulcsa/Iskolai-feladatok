@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Napok</title>
+    <script src="napok.js" defer></script>
+</head>
+
+<body>
+    <h1>Napok lekérdezése</h1>
+    <p>Készíts napok.html néven weboldalt, amelyen menüszerűen kiiratod a napok neveit, pl. így:</p>
+
+    <ol>
+        <li>- hétfő</li>
+        <li>- kedd</li>
+        <li>- szerda</li>
+        <li>- csütörtök</li>
+        <li>- péntek</li>
+        <li>- szombat</li>
+        <li>- vasárnap</li>
+    </ol>
+
+    <p>Ezt követően kérd be a felhasználótól a nap sorszámát.</p>
+
+    <label for="napok">Itt add meg a nap sorszámát: </label>
+    <input type="text" id="napok" size="3">
+    <button onclick="mutasd();">Mutasd az információt!</button>
+    <br>
+    <div id="ki"></div>
+    
+    <p>Ha megfelelő sorszámot adott meg, akkor a mellékelt zip állományban lévő oldal tartalmát jelenítse meg a menü mellett egy kiemelt keretben - a keretben történő megjelenítéshez nézz utána az iframe HTML tag használatának! (A nap sorszámát beolvasó mező ekkor tűnjön el.) A keret alatt legyen egy "Elolvastam" gomb. Ha erre rákattint a felhasználó, tűnjön el a keret tartalma és újra legyen látható a nap sorszámát beolvasó mező.</p>
+    <p>Ha nem a megfelelő sorszámot adta meg a felhasználó, akkor írass ki valamilyen erre utaló üzentet.</p>
+        
+</body>
+</html>

@@ -1,0 +1,61 @@
+-- 1.
+CREATE DATABASE autoberles CHARACTER SET utf8 COLLATE utf8_hungarian_ci;
+use autoberles;
+
+-- 2.
+CREATE TABLE berlok(
+    id int AUTO_INCREMENT PRIMARY KEY,
+    nev varchar(100) NOT null,
+    jogositvany varchar(15) NOT null,
+    telefonszam varchar(20)
+);
+
+CREATE TABLE autok(
+    id int AUTO_INCREMENT PRIMARY KEY,
+    rendszam varchar(6) NOT null UNIQUE,
+    tipus varchar(100) NOT null,
+    evjarat SMALLINT,
+    szin varchar(30)
+);
+
+CREATE TABLE kolcsonzes (
+    id int AUTO_INCREMENT PRIMARY KEY,
+    berloid int,
+    autoid int,
+    berletkezdete date NOT null,
+    napokszama tinyint,
+    napidij int NOT null
+);
+
+-- idegen kulcs megadása következik
+ALTER TABLE kolcsonzes add FOREIGN KEY (berloid) REFERENCES berlok(id);
+ALTER TABLE kolcsonzes add FOREIGN KEY (autoid) REFERENCES autok(id);
+
+
+3.
+INSERT INTO `autok`(`id`, `rendszam`, `tipus`, `evjarat`, `szin`) 
+VALUES
+(null,"ABC456","Ford Ka",2003,"Pink"),
+(null,"ABC123","Volkswagen Golf",2011,"Fehér"),
+(null,"ABC157","Ford Mondeo",2015,"Feka"),
+(null,"ABC448","Volkswagen Golf",2012,"Kék");
+
+INSERT INTO `kolcsonzes`(`berloid`, `autoid`, `berletkezdete`, `napokszama`, `napidij`) VALUES
+(1,3,'2017-04-23',6,12500),
+(2,2,'2017-04-25',NULL,9999);
+
+ALTER TABLE berlok add INDEX jogositvanyIDX(jogositvany);
+--vagy
+--Create ubdex higisutvabyIDX on berlok(jogositvany)
+
+ALTER TABLE berlok add INDEX jogositvanyIDX(jogositvany);
+
+alter TABLE autok drop INDEX rendszam; 
+
+ALTER TABLE autok MODIFY evjarat int;
+
+ALTER TABLE autok ADD veteliAr Bigint;
+
+ALTER TABLE berlok DROP telefonszam;
+
+

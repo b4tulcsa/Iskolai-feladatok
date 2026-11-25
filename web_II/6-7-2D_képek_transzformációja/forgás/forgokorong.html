@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Forgó Lemez</title>
+
+        <style>
+            body {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                background-color: f0f0f0;
+            }
+
+            div {
+                width: 250px;
+                height: 250px;
+                border-radius: 50%;
+                margin: 10px auto;
+                animation: forgasjobbra 4s linear infinite;
+                background-image: url("lemez.jpg");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            }
+
+            div:hover {
+                animation: forgasbalra 4s linear infinite;
+            }
+
+            @keyframes forgasjobbra {
+                from {
+                    transform: rotate(0deg);
+                }
+
+                to {
+                    transform: rotate(360deg);
+                }
+            }
+
+            @keyframes forgasbalra {
+                from {
+                    transform: rotate(360deg);
+                }
+
+                to {
+                    transform: rotate(0deg);
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <div></div>
+    </body>
+</html>
